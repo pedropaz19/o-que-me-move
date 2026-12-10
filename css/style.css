@@ -1,0 +1,160 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000000;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    font-size: 18px;
+}
+
+header {
+    background-color: #2b0046;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.cabecalho-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cabecalho-titulo img {
+    width: 227px;
+    height: 227px;
+    object-fit: contain;
+    margin: 0;
+}
+
+.cabecalho-titulo h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-hamburger {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.menu-hamburger span {
+    width: 30px;
+    height: 3px;
+    background-color: white;
+}
+
+
+nav {
+    display: none;
+    position: fixed;
+    top: 70px;
+    right: 20px;
+    background-color: #2b0046;
+    padding: 15px;
+    border: 2px solid #774a8d;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1;
+}
+
+#menu:checked ~ nav {
+    display: flex;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #ff00d4;
+}
+
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+section {
+    background-color: #5a229e;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #774a8d;
+}
+
+h2 {
+    color: #d6a3ff;
+    font-size: 28px;
+}
+
+h3 {
+    color: #d6a3ff;
+    font-size: 21px;
+}
+
+section p {
+    color: #d6a3ff;
+    font-size: 19px;
+}
+
+#sobre, #objetivos, #imagens {
+    text-align: center;
+}
+
+#sobre img, #objetivos img {
+    display: block;
+    margin: 10px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+img {
+    max-width: 100%;
+    margin-top: 10px;
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.galeria {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.galeria div {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.galeria img {
+    width: 100%;
+    height: 277px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #2b0046;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+}
